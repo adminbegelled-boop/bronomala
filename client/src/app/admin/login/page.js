@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import Link from 'next/link';
-import { ShieldCheck, Mail, Lock, ArrowLeft, Loader2, AlertCircle, KeyRound, Flame, School } from 'lucide-react';
+import { ShieldCheck, Mail, Lock, ArrowLeft, Loader2, AlertCircle } from 'lucide-react';
 import { adminLogin, setAuthToken } from '../../../lib/api';
 
 export default function AdminLoginPage() {
@@ -31,12 +31,6 @@ export default function AdminLoginPage() {
     } finally {
       setLoading(false);
     }
-  };
-
-  const handleFillDemo = () => {
-    setEmail('admin@firewell.com');
-    setPassword('admin123');
-    setError(null);
   };
 
   return (
@@ -123,26 +117,6 @@ export default function AdminLoginPage() {
               )}
             </button>
           </form>
-
-          {/* Quick Demo Access Box */}
-          <div className="mt-8 pt-6 border-t border-slate-800">
-            <div className="flex items-center justify-between text-xs text-slate-400 mb-2">
-              <span className="flex items-center gap-1 font-semibold text-slate-300">
-                <KeyRound className="w-3.5 h-3.5 text-orange-400" /> ডিফল্ট লগইন তথ্য
-              </span>
-              <button
-                type="button"
-                onClick={handleFillDemo}
-                className="text-pink-400 hover:text-pink-300 font-semibold underline"
-              >
-                স্বয়ংক্রিয় পূরণ
-              </button>
-            </div>
-            <div className="bg-slate-950 p-3 rounded-xl text-xs font-mono text-slate-400 space-y-1 border border-slate-800/80">
-              <div>ইমেইল: <span className="text-slate-200">admin@firewell.com</span></div>
-              <div>পাসওয়ার্ড: <span className="text-slate-200">admin123</span></div>
-            </div>
-          </div>
         </div>
       </div>
     </div>
