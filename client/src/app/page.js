@@ -47,7 +47,7 @@ export default function LandingPage() {
   const [isSearchOpen, setIsSearchOpen] = useState(false);
   const [copiedLink, setCopiedLink] = useState(false);
 
-  // Synchronized countdown to 19-12-2026 08:00 AM (National Flag Hoisting)
+  // Synchronized countdown to 26-12-2026 08:00 AM (National Flag Hoisting)
   const [timeLeft, setTimeLeft] = useState({
     days: 0,
     hours: 0,
@@ -56,7 +56,7 @@ export default function LandingPage() {
   });
 
   useEffect(() => {
-    const targetDate = new Date('2026-12-19T08:00:00+06:00').getTime();
+    const targetDate = new Date('2026-12-26T08:00:00+06:00').getTime();
 
     const updateTimer = () => {
       const now = new Date().getTime();
@@ -99,7 +99,7 @@ export default function LandingPage() {
           <span>🔥 বর্ণমালা মাল্টিমিডিয়া স্কুল পূর্ণমিলনী ২০২৬</span>
           <span>•</span>
           <span>🎓 প্রাক্তন ও বর্তমান শিক্ষার্থীদের মহামিলনমেলা</span>
-          <span>📅 তারিখ: ১৯-১২-২০২৬</span>
+          <span>📅 তারিখ: ২৬-১২-২০২৬</span>
           <span>•</span>
           <span>📞 জরুরি যোগাযোগ: মাজেদ স্যার - 01714785807 | মিঠু স্যার - 01316050399</span>
           <span>•</span>
@@ -189,7 +189,7 @@ export default function LandingPage() {
             <span className="text-orange-400 font-extrabold uppercase">বর্ণমালা মাল্টিমিডিয়া স্কুল</span>
             <span>•</span>
             <span>গ্র্যান্ড পূর্ণমিলনী ২০২৬</span>
-            <span className="text-yellow-300 font-extrabold">তারিখ: ১৯-১২-২০২৬ (সকাল ০৮:০০ - বিকাল ০৫:০০)</span>
+            <span className="text-yellow-300 font-extrabold">তারিখ: ২৬-১২-২০২৬ (সকাল ০৮:০০ - বিকাল ০৫:০০)</span>
           </div>
 
           {/* Main Title */}
@@ -583,7 +583,7 @@ export default function LandingPage() {
       <section id="schedule" className="py-16 sm:py-20 px-4 sm:px-6 max-w-3xl mx-auto">
         <div className="text-center mb-10">
           <span className="px-3 py-1 rounded-full text-xs font-black uppercase tracking-widest bg-orange-500/10 text-orange-400 border border-orange-500/25">
-            📅 শনিবার, ১৯-১২-২০২৬ • অফিশিয়াল কর্মসূচি
+            📅 শনিবার, ২৬-১২-২০২৬ • অফিশিয়াল কর্মসূচি
           </span>
           <h2 className="text-2xl sm:text-4xl font-black text-white font-['Space_Grotesk'] mt-2">
             পূর্ণমিলনীর পূর্ণাঙ্গ সময়সূচি

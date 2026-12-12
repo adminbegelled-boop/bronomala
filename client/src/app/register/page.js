@@ -133,7 +133,7 @@ export default function RegisterPage() {
               পূর্ণমিলনী রেজিস্ট্রেশন ফর্ম
             </h1>
             <p className="text-pink-100 text-xs mt-1">
-              তারিখ: ১৯-১২-২০২৬ • পাস পেতে নিচের ৪টি তথ্য পূরণ করুন
+              তারিখ: ২৬-১২-২০২৬ • পাস পেতে নিচের ৪টি তথ্য পূরণ করুন
             </p>
           </div>
 
@@ -210,7 +210,7 @@ export default function RegisterPage() {
                       <QrCode className="w-4 h-4 text-orange-400" />
                       <span>গেট এন্ট্রি টিকেট</span>
                     </div>
-                    <span className="font-bold text-yellow-300">১৯-১২-২০২৬ (সকাল ০৮:০০ টা)</span>
+                    <span className="font-bold text-yellow-300">২৬-১২-২০২৬ (সকাল ০৮:০০ টা)</span>
                   </div>
                 </div>
 

@@ -213,7 +213,7 @@ export default function RegistrationModal({ isOpen, onClose }) {
                     <QrCode className="w-5 h-5 text-orange-400" />
                     <span>গেট এন্ট্রি টিকেট</span>
                   </div>
-                  <span className="font-bold text-yellow-300">১৯-১২-২০২৬ (সকাল ০৮:০০ টা)</span>
+                  <span className="font-bold text-yellow-300">২৬-১২-২০২৬ (সকাল ০৮:০০ টা)</span>
                 </div>
               </div>
 
